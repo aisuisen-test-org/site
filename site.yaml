@@ -2,7 +2,7 @@ schema_version: 1
 site_id: site_01M8E4JERA6EE2MZ0MPJTA021B
 template:
   name: dental-standard
-  version: 1.0.0
+  version: 9.9.9
 industry_pack:
   id: medical_dental
   version: 2
